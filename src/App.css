@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  background-color: #0C67A0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 380px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  padding: 36px 32px 30px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.form-toggle {
+  display: flex;
+  flex-direction: row;      /* Ensures tabs are horizontal */
+  margin-bottom: 25px;
+  gap: 0;
+}
+
+
+.form-toggle button {
+  flex: 1;
+  padding: 18px 0 12px 0;
+  font-size: 21px;
+  font-weight: 500;
+  background: #f3f3f3;
+  border: none;
+  border-radius: 16px 16px 0 0;
+  color: #033452;
+  cursor: pointer;
+  transition: background 0.28s, color 0.15s;
+  outline: none;
+  gap: 7;
+}
+
+.form-toggle .active {
+  background: #033452;
+  color: #fff;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.form h2 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.form input {
+  padding: 14px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 17px;
+  outline: none;
+  transition: border-color 0.21s;
+}
+
+.form input:focus {
+  border-color: #033452;
+}
+
+.form a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 16px;
+  margin-bottom: 11px;
+  align-self: flex-end;
+  transition: text-decoration 0.21s;
+  cursor: pointer;
+}
+
+.form a:hover {
+  text-decoration: underline;
+}
+
+.form button {
+  padding: 13px 0;
+  background: #033452;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.21s;
+}
+
+.form button:hover {
+  background: #022942;
+}
+
+.form p {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 15px;
+  color: #222;
+}
+
+.form p a {
+  color: #007bff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form p a:hover {
+  text-decoration: underline;
+}
